@@ -1,4 +1,5 @@
-streamlit==1.55.0
-altair==4.2.2
-opencv-python
+streamlit
+opencv-python-headless
 numpy
+pandas
+yt-dlp
